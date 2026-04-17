@@ -1,0 +1,56 @@
+# 🔹 Python cache files
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# 🔹 Virtual environment
+
+venv/
+env/
+ENV/
+
+# 🔹 Jupyter Notebook checkpoints
+
+.ipynb_checkpoints/
+
+# 🔹 System files
+
+.DS_Store
+Thumbs.db
+
+# 🔹 Model files (optional - keep if you want to upload model)
+
+models/*.pkl
+
+# 🔹 Large data files (optional)
+
+data/raw/*.csv
+data/processed/*.csv
+
+# 🔹 Logs & temp files
+
+*.log
+
+# 🔹 VS Code settings
+
+.vscode/
+
+# 🔹 Streamlit cache
+
+.streamlit/
+
+# 🔹 Python environment files
+
+.python-version
+
+# 🔹 Pip cache
+
+pip-wheel-metadata/
+
+# 🔹 Distribution / build files
+
+build/
+dist/
+*.egg-info/
